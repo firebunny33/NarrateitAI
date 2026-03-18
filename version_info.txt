@@ -1,0 +1,38 @@
+# version_info.txt
+# Windows EXE version metadata — referenced in NarrateitAI.spec
+# Displayed in File Properties > Details tab on Windows
+#
+# Update the version numbers and strings to match your release.
+
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),       # (major, minor, patch, build)
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,                  # VOS_NT_WINDOWS32
+    fileType=0x1,                # VFT_APP
+    subtype=0x0,
+    date=(0, 0),
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          u'040904B0',           # Language: English (US), Unicode
+          [
+            StringStruct(u'CompanyName',      u'NarrateitAI'),
+            StringStruct(u'FileDescription',  u'NarrateitAI — OCR screen reader with TTS'),
+            StringStruct(u'FileVersion',      u'1.0.0.0'),
+            StringStruct(u'InternalName',     u'NarrateitAI'),
+            StringStruct(u'LegalCopyright',   u'Copyright © 2025 NarrateitAI'),
+            StringStruct(u'OriginalFilename', u'NarrateitAI.exe'),
+            StringStruct(u'ProductName',      u'NarrateitAI'),
+            StringStruct(u'ProductVersion',   u'1.0.0.0'),
+          ]
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct(u'Translation', [0x0409, 1200])])
+  ]
+)

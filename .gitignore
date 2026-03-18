@@ -1,0 +1,15 @@
+﻿.venv/
+.venv_ocr/
+dist/
+build/
+models/
+Tesseract-OCR/
+eSpeak-NG/
+piper/
+__pycache__/
+*.wav
+*.exe
+*.zip
+crash_log.txt
+launch_log.txt
+ocr_*.txt
